@@ -7,7 +7,7 @@ Parameter ADAPTER = "EnsLib.HTTP.InboundAdapter";
 Method OnProcessInput(pRequest As %Stream.Object, Output pResponse As Ens.Response) As %Status
 {
     Set startTime = $ZH
-    
+    // adicionanod comentario para atualizar diferença
     Try
     {
         // Validação de escopo com parênteses obrigatórios e funções em UPPERCASE

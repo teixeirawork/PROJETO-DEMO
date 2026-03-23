@@ -5,10 +5,7 @@
   "Mappings":{
     "CLS":{
       "*":{
-        "directory":"cls/"
-      },
-      "UnitTest":{
-        "directory":"test/"
+        "directory":"src/"
       }
     },
     "DFI":{
@@ -28,7 +25,7 @@
     },
     "MAC":{
       "*":{
-        "directory":"rtn/"
+        "directory":"src/"
       }
     },
     "PTD":{
